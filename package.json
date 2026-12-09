@@ -50,7 +50,7 @@
 	},
 	"dependencies": {
 		"linkedom": "^0.18.13",
-		"quickjs-emscripten": "^0.31.0",
+		"quickjs-emscripten": "^0.32.0",
 		"zod": "^4.0.0"
 	},
 	"devDependencies": {
