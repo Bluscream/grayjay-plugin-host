@@ -33,7 +33,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 26
           cache: npm
 
       # `better-sqlite3` and friends are not dependencies here, but npm still gates install scripts;
